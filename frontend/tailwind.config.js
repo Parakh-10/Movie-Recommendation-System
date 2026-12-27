@@ -7,11 +7,15 @@ export default {
   theme: {
     extend: {
       colors: {
-        background: "#0d0e12",
-        surface: "#16181e",
-        surfaceLight: "#20242c",
-        primary: "#e50914",
-        accent: "#38bdf8",
+        background: "#11151d",
+        surface: "#1a202c",
+        surfaceLight: "#2d3748",
+        primary: "#f2b233",
+        accent: "#f2b233",
+      },
+      fontFamily: {
+        sans: ['Mukta', 'sans-serif'],
+        heading: ['Anybody', 'sans-serif'],
       }
     },
   },
