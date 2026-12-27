@@ -146,7 +146,7 @@ CURATED_REGIONAL_CATALOG: Dict[str, List[Dict[str, Any]]] = {
         {"movieId": 930013, "imdbId": "tt0190332", "title": "Crouching Tiger, Hidden Dragon", "region": "asian"},
         {"movieId": 930014, "imdbId": "tt1588170", "title": "I Saw the Devil", "region": "asian"},
         {"movieId": 930015, "imdbId": "tt1190539", "title": "The Chaser", "region": "asian"},
-        {"movieId": 930016, "imdbId": "tt10248056", "title": "Demon Slayer - Kimetsu no Yaiba - The Movie: Mugen Train", "region": "asian"},
+        {"movieId": 930016, "imdbId": "tt11032374", "title": "Demon Slayer: Kimetsu no Yaiba - The Movie: Mugen Train", "region": "asian"},
         {"movieId": 930017, "imdbId": "tt11032324", "title": "Jujutsu Kaisen 0", "region": "asian"},
         {"movieId": 930018, "imdbId": "tt20244586", "title": "The First Slam Dunk", "region": "asian"},
         {"movieId": 930019, "imdbId": "tt10850258", "title": "Alice in Borderland", "region": "asian"},
